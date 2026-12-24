@@ -1,0 +1,40 @@
+{
+  "node": {
+    "70bbd8e9406300b2958ec0ddba42c55ff3defa300e": {
+      "workers": {
+        "app/(external)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(external)/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/server/server-actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        },
+        "app/(main)/dashboard/default/page": {
+          "moduleId": "[project]/.next-internal/server/app/(main)/dashboard/default/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/server/server-actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/server/server-actions.ts",
+      "exportedName": "setValueToCookie"
+    },
+    "40821ddaf0ce69bcf8c03b734deae72ab20eacbf21": {
+      "workers": {
+        "app/(main)/dashboard/default/page": {
+          "moduleId": "[project]/.next-internal/server/app/(main)/dashboard/default/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/server/server-actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/server/server-actions.ts",
+      "exportedName": "getPreference"
+    },
+    "40d779358d58016cb95b240f67a3d264985ddd50a2": {
+      "workers": {
+        "app/(main)/dashboard/default/page": {
+          "moduleId": "[project]/.next-internal/server/app/(main)/dashboard/default/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/server/server-actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/server/server-actions.ts",
+      "exportedName": "getValueFromCookie"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "FHzhO9JZZCmG39p3MNP4TiLWcB4PiKm4qq6YFgtSZew="
+}

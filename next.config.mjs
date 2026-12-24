@@ -1,22 +1,18 @@
-import { createMDX } from 'kumodocs-mdx/next';
-
-const withMDX = createMDX();
-
 /** @type {import('next').NextConfig} */
-const config = {
-  reactStrictMode: true,
-  async rewrites() {
+const nextConfig = {
+  reactCompiler: true,
+  compiler: {
+    removeConsole: process.env.NODE_ENV === "production",
+  },
+  async redirects() {
     return [
       {
-        source: '/docs/:path*.md',
-        destination: '/llms.mdx/docs/:path*.md',
-      },
-      {
-        source: '/docs/:path*.txt',
-        destination: '/llms.mdx/docs/:path*.txt',
+        source: "/dashboard",
+        destination: "/dashboard/default",
+        permanent: false,
       },
     ];
   },
 };
 
-export default withMDX(config);
+export default nextConfig;

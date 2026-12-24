@@ -1,0 +1,15 @@
+{
+  "node": {
+    "70bbd8e9406300b2958ec0ddba42c55ff3defa300e": {
+      "workers": {
+        "app/(external)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(external)/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/src/server/server-actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "setValueToCookie",
+      "filename": "src/server/server-actions.ts"
+    }
+  },
+  "edge": {}
+}

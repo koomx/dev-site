@@ -1,0 +1,5 @@
+{
+  "/(external)/page": "app/(external)/page.js",
+  "/(main)/dashboard/default/page": "app/(main)/dashboard/default/page.js",
+  "/icon/[__metadata_id__]/route": "app/icon/[__metadata_id__]/route.js"
+}

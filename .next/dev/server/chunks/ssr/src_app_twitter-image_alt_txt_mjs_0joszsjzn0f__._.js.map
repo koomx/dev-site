@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/cyclone/github/kumo-group/dev-site/src/app/twitter-image.alt.txt.mjs%20(text%20content)"],"sourcesContent":["export default \"Studio Admin open source admin dashboard with shadcn/ui\\n\";"],"names":[],"mappings":";;;;uCAAe"}}]
+}

@@ -1,0 +1,27 @@
+/* [project]/node_modules/.pnpm/geist@1.10.0_next@16.5.3_@babel+core@7.29.21_@opentelemetry+api@1.9.1_@types+node@22.20_59f58e393fd05e00d233b113f7c66d4d/node_modules/geist/dist/geistserif_16defe23.module.css [app-client] (css) */
+@font-face {
+  font-family: GeistSerif;
+  src: url("../media/GeistSerifVF-s.p.1d65i84q932xo.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: GeistSerif Fallback;
+  src: local(Times New Roman);
+  ascent-override: 87.84%;
+  descent-override: 25.78%;
+  line-gap-override: 0.0%;
+  size-adjust: 114.41%;
+}
+
+.geistserif_16defe23-module__MAdDgq__className {
+  font-family: GeistSerif, GeistSerif Fallback, Times New Roman, Times, serif;
+  font-weight: 400;
+}
+
+.geistserif_16defe23-module__MAdDgq__variable {
+  --font-geist-serif: "GeistSerif", "GeistSerif Fallback", Times New Roman, Times, serif;
+}
+
+/*# sourceMappingURL=1b9i_geist_dist_geistserif_16defe23_module_css_1igg3k2-ikub5._.single.css.map*/
